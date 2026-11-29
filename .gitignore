@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/README.md
+!/README.ko.md
+!/pixel-felica.cmd
+!/start-pixel-felica.cmd
+!/logs/
+/logs/*
+!/logs/logcat.txt
+
+!/screenshots/
+/screenshots/*
+!/screenshots/osaifu-my-services.png
+!/screenshots/osaifu-transit-catalog.png
+!/screenshots/pixel-system-service-app-info.png
+!/screenshots/pixel-system-service-storage.png

@@ -1,0 +1,35 @@
+Pixel 11 Pro · Android 17 · CD1A.260618.001.C2
+November 28, 2026
+
+Original US SKU, stock boot image
+  ro.boot.hardware.sku=G7SWN
+  PixelNfc: not ROW sku
+
+Global SKU after relock and stock boot image restoration
+  ro.boot.hardware.sku=GM45K
+  ro.boot.verifiedbootstate=green
+  ro.boot.vbmeta.device_state=locked
+  ro.boot.flash.locked=1
+  ro.boot.veritymode=enforcing
+
+Locked GM45K, Airplane mode, Wi-Fi and Japan VPN, first attempt
+  CountryDetectionService: Attempt #1: Result='2'
+  CountryDetectionService: Detection successful: ISO=others, Source=COUNTRY_DETECTION_SOURCE_IP_COUNTRY
+
+Locked GM45K, first attempt after reboot and VPN reconnection
+  CountryDetectionService: Attempt #1: Result='2'
+
+Locked GM45K, after roughly two minutes on the Japan VPN and a fresh clear
+  CountryDetectionService: Attempt #1: Result='1'
+  CountryDetectionService: Detection successful: ISO=jp, Source=COUNTRY_DETECTION_SOURCE_IP_COUNTRY
+  CountryDetectionService: Updating isInJapan status to: JP
+  PixelNfc: Result of getting country: 1
+
+After disabling Airplane mode and disconnecting the VPN
+  gsm.operator.iso-country=us,
+  PixelNfc: Result of getting country: 1
+  Osaifu-Keitai screen observed: My Services
+
+Follow-up screenshots on the same relocked device
+  Osaifu-Keitai My Services tab opened
+  Osaifu-Keitai Recommend catalog showed Mobile Suica, Mobile PASMO, and Mobile ICOCA
